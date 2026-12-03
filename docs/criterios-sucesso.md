@@ -1,9 +1,9 @@
 # Objetivos e critérios de sucesso
 
 !!! note "Situação desta página"
-    Seção 4 do Documento de Requisitos — **em revisão**. Valores marcados com
-    **[A DECIDIR]** são propostas que dependem de aprovação do responsável pelo projeto.
-    Os critérios de aceitação finais do projeto (Seção 15) serão consolidados nesta página.
+    Seção 4 do Documento de Requisitos — **aprovada** (D-016), incluindo as metas de mineração
+    de dados M1 a M5 (D-017). Os critérios de aceitação finais do projeto (Seção 15) serão
+    consolidados nesta página.
 
 Esta página responde a duas tarefas da etapa *Entendimento do negócio* da
 [CRISP-DM](metodologia.md): **determinar os objetivos de negócio e os critérios de sucesso** e
@@ -132,11 +132,11 @@ internas e por estabilidade.
 
 | # | Meta | Critério proposto | Situação |
 |:-:|:---|:---|:---|
-| M1 | Número de grupos interpretável | Entre 2 e 6 grupos | **[A DECIDIR]** |
-| M2 | Grupos com tamanho útil | Nenhum grupo com menos de 5% dos estudantes; no DBSCAN, pontos classificados como ruído reportados à parte | **[A DECIDIR]** |
-| M3 | Separação entre grupos | Silhueta, Davies-Bouldin e Calinski-Harabasz calculados e reportados para todos os modelos; o escolhido deve ser superior ao mesmo algoritmo aplicado a dados embaralhados (referência sem estrutura) | **[A DECIDIR]** |
-| M4 | Estabilidade | Índice de Rand Ajustado (ARI) médio ≥ 0,80 entre execuções com sementes e reamostragens diferentes | **[A DECIDIR]** |
-| M5 | Variáveis do agrupamento | Agrupamento feito apenas com variáveis de aprendizagem; variáveis sensíveis usadas, no máximo, para descrever os grupos | **[A DECIDIR]** |
+| M1 | Número de grupos interpretável | Entre 2 e 6 grupos | Aprovada (D-017) |
+| M2 | Grupos com tamanho útil | Nenhum grupo com menos de 5% dos estudantes; no DBSCAN, pontos classificados como ruído reportados à parte | Aprovada (D-017) |
+| M3 | Separação entre grupos | Silhueta, Davies-Bouldin e Calinski-Harabasz calculados e reportados para todos os modelos; o escolhido deve ser superior ao mesmo algoritmo aplicado a dados embaralhados (referência sem estrutura) | Aprovada (D-017) |
+| M4 | Estabilidade | Índice de Rand Ajustado (ARI) médio ≥ 0,80 entre execuções com sementes e reamostragens diferentes | Aprovada (D-017) |
+| M5 | Variáveis do agrupamento | Agrupamento feito apenas com variáveis de aprendizagem; variáveis sensíveis usadas, no máximo, para descrever os grupos | Aprovada (D-017) |
 
 !!! warning "Ressalva sobre as métricas"
     Métricas internas medem o quanto os grupos são compactos e separados, **não** se são úteis
@@ -169,4 +169,4 @@ Informações desejadas pelo projeto que **não existem** na base disponível.
 
 !!! info "Fonte"
     Objetivo geral definido pelo responsável pelo projeto no escopo inicial (03/12/2026).
-    Objetivos específicos e metas: proposta em revisão, versão 0.1.
+    Objetivos específicos e metas M1 a M5 aprovados em 03/12/2026 (D-016 e D-017).
