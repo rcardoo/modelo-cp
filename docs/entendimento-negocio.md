@@ -1,4 +1,70 @@
 # Entendimento de negócio
+
+## Problema de negócio
+
+!!! note "Situação desta seção"
+    Seção 3 do Documento de Requisitos — **em revisão**. Itens marcados com **[A CONFIRMAR]**
+    dependem de informações da instituição.
+
+### Situação atual
+
+A instituição dispõe de informações educacionais sobre seus estudantes — notas, faltas,
+reprovações, hábitos de estudo e participação em apoios e atividades. Essas informações,
+porém, costumam ser analisadas **aluno a aluno** ou **turma a turma**, a partir da percepção de
+cada professor.
+
+**[A CONFIRMAR]** Como a equipe pedagógica do Colégio Praticus identifica hoje os estudantes
+que precisam de acompanhamento ou de estratégias diferenciadas (conselhos de classe,
+relatórios de notas, observação dos professores, outro processo)?
+
+### Problema
+
+> **A equipe pedagógica não dispõe de um meio sistemático e objetivo para identificar padrões
+> comuns de aprendizagem entre os estudantes, o que dificulta planejar ações pedagógicas
+> direcionadas a grupos com necessidades semelhantes.**
+
+### Consequências do problema
+
+- **Ações genéricas:** estratégias de ensino planejadas para a turma "média" tendem a não
+  atender estudantes com perfis distintos.
+- **Identificação tardia:** dificuldades que seguem um padrão recorrente (por exemplo, queda de
+  notas ao longo dos períodos associada a faltas) podem ser percebidas apenas no fim do ciclo.
+- **Dependência da percepção individual:** padrões que envolvem várias variáveis ao mesmo tempo
+  são difíceis de enxergar sem apoio analítico, e a leitura pode variar de um professor para
+  outro.
+- **Dificuldade de priorização:** sem uma visão de grupos, é mais difícil decidir onde
+  concentrar recursos de apoio, como reforço e acompanhamento.
+
+### Pergunta de negócio
+
+> **Quais perfis de aprendizagem existem entre os estudantes e quais características distinguem
+> cada perfil?**
+
+A partir da resposta, a equipe pedagógica poderá perguntar: *que estratégia, acompanhamento ou
+atividade é mais adequada a cada perfil?* — decisão que permanece com a equipe pedagógica.
+
+### Por que aprendizado não supervisionado
+
+| Abordagem | O que exige | Adequação ao problema |
+|:---|:---|:---|
+| Supervisionada (classificação ou regressão) | Uma resposta conhecida para aprender, como "aprovado/reprovado" ou a nota final | Responde a outra pergunta: *prever* um resultado individual. Não revela perfis |
+| **Não supervisionada (agrupamento)** | Apenas as características dos estudantes | Descobre grupos a partir dos próprios dados, sem categorias definidas previamente — é o que a pergunta de negócio pede |
+
+!!! warning "Observação sobre a base de dados"
+    A base Student Performance foi publicada originalmente para **previsão** da nota final
+    (`G3` é indicada como variável-alvo). Neste projeto ela é usada para **agrupamento**, e as
+    notas entram como características dos estudantes, não como alvo. A forma de uso das notas
+    no agrupamento será decidida em [Preparação dos dados](preparacao.md).
+
+### O que o projeto não pretende resolver
+
+Para delimitar o problema (o detalhamento fica em *Escopo e limitações*):
+
+- prever reprovação, evasão ou a nota de um estudante individualmente;
+- diagnosticar dificuldades de aprendizagem individuais;
+- classificar, ranquear ou rotular estudantes de forma permanente;
+- substituir a avaliação dos professores ou da equipe pedagógica.
+
 ## Marcos negociais
 ???+ abstract "Fase 1: Preparação do ambiente"
     - [x] Criar repositório GitHub ([rcardoo/modelo-cp](https://github.com/rcardoo/modelo-cp))
