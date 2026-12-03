@@ -1,0 +1,2 @@
+# Dados originais são imutáveis: o Git não deve converter quebras de linha (LF/CRLF).
+data/raw/** -text
