@@ -24,3 +24,5 @@ do responsável pelo projeto.
 | D-011 | 03/12/2026 | Licença MIT em nome de rcardoo | Recomendação aprovada pelo responsável | Aprovada |
 | D-012 | 03/12/2026 | Instalação das dependências (`uv sync`) e código em `src/` somente quando o desenvolvimento for autorizado | A fase atual é de construção dos requisitos | Aprovada |
 | D-013 | 03/12/2026 | Aprovação das seções 1 (Apresentação, `index.md`) e 2 (Metodologia, `metodologia.md`) do Documento de Requisitos | Validadas pelo responsável pelo projeto | Aprovada |
+| D-014 | 03/12/2026 | Aprovação da Seção 3 (Problema de negócio, `entendimento-negocio.md`) | Validada pelo responsável pelo projeto | Aprovada |
+| D-015 | 03/12/2026 | Enviar ao GitHub (push) a cada seção aprovada; seções em revisão ficam em commits locais | Proposta aceita pelo responsável pelo projeto | Aprovada |

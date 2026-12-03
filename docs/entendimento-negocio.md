@@ -3,8 +3,8 @@
 ## Problema de negócio
 
 !!! note "Situação desta seção"
-    Seção 3 do Documento de Requisitos — **em revisão**. Itens marcados com **[A CONFIRMAR]**
-    dependem de informações da instituição.
+    Seção 3 do Documento de Requisitos — **aprovada** (D-014). Itens marcados com
+    **[A CONFIRMAR]** dependem de informações da instituição.
 
 ### Situação atual
 
